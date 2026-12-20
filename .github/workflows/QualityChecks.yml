@@ -78,7 +78,9 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: correctness-diagnostics
-          path: app/build/reports/tests/testDebugUnitTest
+          path: |
+            app/build/reports/tests/testDebugUnitTest
+            design-system/build/reports/tests/testDebugUnitTest
           retention-days: 7
 
   style-policy:

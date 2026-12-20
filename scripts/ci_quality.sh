@@ -35,6 +35,8 @@ case "$MODE" in
         --tests 'com.android.purebilibili.core.store.AppNavigationSettingsMappingPolicyTest.gestureRotationAndTranslationPreferencesAreIndependent'
         --tests 'com.android.purebilibili.core.store.AppNavigationSettingsMappingPolicyTest.populatedPreferences_mapToNavigationSettingsCorrectly'
         --tests 'com.android.purebilibili.core.store.ThemeSelectionMigrationPolicyTest'
+      :design-system:testDebugUnitTest
+        --tests 'com.android.purebilibili.core.ui.components.AdaptivePreferenceRowPolicyTest'
     )
     ;;
   style)
